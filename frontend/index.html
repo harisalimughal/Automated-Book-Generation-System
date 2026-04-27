@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automated Book Generation System</title>
+  <link rel="stylesheet" href="/frontend/style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">FastAPI + Gemini + Supabase</p>
+      <h1>Automated Book Generation System</h1>
+      <p class="lede">Create a book, upload titles from CSV or Excel, generate an outline, write chapters with summary chaining, and compile a final text file.</p>
+    </section>
+
+    <section class="panel">
+      <label for="title">Book title</label>
+      <input id="title" type="text" placeholder="Enter a book title">
+
+      <label for="notes">Outline notes before generation</label>
+      <textarea id="notes" rows="4" placeholder="Optional editor notes for the outline"></textarea>
+
+      <label for="decision">Editor decision</label>
+      <select id="decision">
+        <option value="no_notes_needed" selected>No notes needed</option>
+        <option value="yes">Yes, send it for review</option>
+        <option value="no">No, pause for later</option>
+      </select>
+
+      <label for="file">Upload CSV or Excel</label>
+      <input id="file" type="file" accept=".csv,.xls,.xlsx">
+
+      <label for="bookId">Book ID</label>
+      <input id="bookId" type="number" min="1" placeholder="Book ID from create/upload">
+
+      <label for="chapterNumber">Chapter number</label>
+      <input id="chapterNumber" type="number" min="1" placeholder="Optional chapter number">
+
+      <div class="actions">
+        <button id="createBookBtn">Create Book</button>
+        <button id="uploadBtn">Upload File</button>
+        <button id="outlineBtn">Generate Outline</button>
+        <button id="chapterBtn">Generate Chapter</button>
+        <button id="listBtn">Get Chapters</button>
+        <button id="compileBtn">Compile Book</button>
+      </div>
+    </section>
+
+    <section class="panel log-panel">
+      <h2>Response</h2>
+      <pre id="output">Ready.</pre>
+    </section>
+  </main>
+
+  <script src="/frontend/script.js"></script>
+</body>
+</html>

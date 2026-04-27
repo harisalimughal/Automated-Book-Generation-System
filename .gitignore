@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Wheels
+pip-wheel-metadata/
+
+# Pytest
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and output
+logs/
+*.log
+outputs/
+
+# Databases
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Coverage
+htmlcov/
+.coverage
+
+# Misc
+*.bak
+*.swp
+*.tmp
+
+# Ignore compiled C extensions
+*.so
